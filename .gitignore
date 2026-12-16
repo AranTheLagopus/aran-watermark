@@ -1,0 +1,7 @@
+/target/
+test-config/
+test-preview.png
+daemon-out.txt
+daemon-err.txt
+*.pdb
+.DS_Store
